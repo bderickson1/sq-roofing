@@ -27,7 +27,7 @@ const steps = [
   {
     step: "02",
     title: "You file the claim",
-    text: "If there's real damage, you call your carrier and open the claim. It has to come from you — the policyholder — and you should be wary of any contractor who offers to file on your behalf. What we hand you is the inspection report, the photographs, and the date of loss, so you have the facts in front of you when you make that call. From there you're not on your own — we stay with the claim through everything that follows: the adjuster meeting, the scope, the supplements, and the final payment.",
+    text: "If there's real damage, you call your carrier and open the claim. What we hand you is the inspection report, the photographs, and the date of loss, so you have the facts in front of you when you make that call. From there you're not on your own — we stay with the claim through everything that follows: the adjuster meeting, the scope, the supplements, and the final payment.",
   },
   {
     step: "03",

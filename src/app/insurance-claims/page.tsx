@@ -27,7 +27,7 @@ const steps = [
   {
     step: "02",
     title: "You file the claim",
-    text: "If there's real damage, you call your insurance company and open the claim. It has to come from you — the policyholder — not from us. We'll tell you exactly what to say and give you the documentation to reference, but we never file on your behalf and you should be wary of any contractor who offers to.",
+    text: "If there's real damage, you call your carrier and open the claim. It has to come from you — the policyholder — and you should be wary of any contractor who offers to file on your behalf. What we hand you is the inspection report, the photographs, and the date of loss, so you have the facts in front of you when you make that call. We don't script it and we don't speak to your insurer for you. The claim is yours, and it stays that way.",
   },
   {
     step: "03",
@@ -37,7 +37,7 @@ const steps = [
   {
     step: "04",
     title: "Supplements when the scope falls short",
-    text: "The first estimate frequently leaves out code-required items — ice and water shield, drip edge, proper ventilation, additional layers discovered during tear-off. We document those and file a supplement with your carrier so they're covered rather than coming out of your pocket.",
+    text: "The first estimate frequently leaves out code-required items — ice and water shield, drip edge, proper ventilation, additional layers discovered during tear-off. We photograph and document those and submit our revised scope to your carrier as a supplement, so they're covered rather than coming out of your pocket.",
   },
   {
     step: "05",

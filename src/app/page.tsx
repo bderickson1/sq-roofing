@@ -27,7 +27,7 @@ const process = [
   {
     step: "03",
     title: "Claim or estimate",
-    text: "If it's storm damage, we handle the claim and meet your adjuster. If it's not, you get a clear fixed estimate.",
+    text: "If it's storm damage, we document it in full and meet your adjuster on the roof. If it's not, you get a clear fixed estimate.",
   },
   {
     step: "04",

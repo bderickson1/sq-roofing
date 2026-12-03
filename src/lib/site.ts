@@ -123,7 +123,7 @@ export const services: Service[] = [
       },
       {
         heading: "Claims are a process, not a phone call",
-        text: "We document the damage properly, meet your adjuster on the roof so nothing gets missed, and file supplements when the initial scope leaves out code-required items like ice and water shield or drip edge. You are responsible for your deductible. That's the law in Colorado, and any contractor who offers to eat it is telling you exactly what kind of company they are.",
+        text: "We document the damage properly, meet your adjuster on the roof so nothing gets missed, and submit a supplemental scope when the initial estimate leaves out code-required items like ice and water shield or drip edge. You are responsible for your deductible. That's the law in Colorado, and any contractor who offers to eat it is telling you exactly what kind of company they are.",
       },
     ],
   },
